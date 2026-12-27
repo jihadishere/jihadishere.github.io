@@ -21,16 +21,16 @@
         }
     }
     .coding {
-        background-image: url(/res/img/coding.png);
+        background-image: url(/res/img/hobby/coding.png);
     }
     .digital-art {
-        background-image: url(/res/img/digitalart.png);
+        background-image: url(/res/img/hobby/digitalart.png);
     }
     .art-3d {
-        background-image: url(/res/img/3dmodelling.png);
+        background-image: url(/res/img/hobby/3dmodelling.png);
     }
     .editing {
-        background-image: url(/res/img/videoediting.png);
+        background-image: url(/res/img/hobby/videoediting.png);
     }
     
 }
