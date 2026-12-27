@@ -2,7 +2,7 @@
 
 body {
     height: 100vh;
-    background: linear-gradient(to bottom,rgb(30, 30, 30),rgb(22, 22, 22));
+    background: linear-gradient(to bottom,rgb(17, 17, 17),rgb(0, 0, 0));
     overflow-x: hidden;
 }
 
