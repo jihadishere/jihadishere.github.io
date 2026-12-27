@@ -1,13 +1,14 @@
 const canvas = document.getElementById('bg');
 const ctx = canvas.getContext('2d');
 
+let gridPos = [0,0]
 const gridSize = 100; 
 const lineColor = '#e5e7eb31'; 
 
 function drawGrid() {
   const dpr = window.devicePixelRatio || 1;
-  const width = window.innerWidth;
-  const height = window.innerHeight;
+  const width = window.innerWidth + gridSize;
+  const height = window.innerHeight + gridSize;
 
   canvas.width = width * dpr;
   canvas.height = height * dpr;
