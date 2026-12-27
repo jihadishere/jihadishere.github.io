@@ -74,6 +74,11 @@ nav {
             border : 1px solid white;
             border-radius: 50%;
         }
+        .social-link {
+            color:white;
+            text-decoration: dashed;
+            font-size: 1rem;
+        }
     }
     .items {
         width: 100%;
