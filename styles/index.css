@@ -43,7 +43,9 @@ nav {
             }
         }
         .select {
-            color: rgb(147, 194, 255);
+            color: rgb(0, 0, 0);
+            background-color: rgba(255, 255, 255, 0.226);
+            border: 1px solid rgba(255, 255, 255, 0.329);
         }
     }
 }
@@ -58,6 +60,7 @@ nav {
         display: flex;
         align-items: center;
         flex-direction: column;
+        text-align: center;
         gap:1rem;
         width: 300px;
         padding: 1rem;
@@ -77,9 +80,13 @@ nav {
         background-color: rgba(0, 0, 0, 0.134);
         border-radius: 0 0 10px 0;
         border: 1px solid rgba(255, 255, 255, 0.197);
+        line-height: 2rem;
         h1 {
             font-size: 3rem;
             line-height: 5rem;
+        }
+        p {
+            text-align: justify;
         }
     }
 }

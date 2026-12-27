@@ -1,0 +1,14 @@
+.content-item {
+    display: flex;
+    flex-wrap: wrap;
+    gap:1rem;
+    .item {
+        corner-shape: bevel;
+        border-radius: 18px 0 18px 0;
+        height: 200px;
+        flex: 1 1 500px;
+        border: 1px solid white;
+        padding: 1rem;
+    }
+    
+}
