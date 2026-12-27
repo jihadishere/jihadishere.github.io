@@ -1,0 +1,8 @@
+@media (max-width: 768px) {
+    .contents {
+        flex-direction: column;
+        .profile {
+            width: 100%;
+        }
+    }
+}
